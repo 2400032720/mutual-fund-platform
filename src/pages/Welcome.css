@@ -1,0 +1,37 @@
+.welcome-container {
+  width: 100vw;
+  height: 100vh;
+  background: linear-gradient(to right, #1e3a8a, #2563eb);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+
+.welcome-container h1 {
+  font-size: 50px;
+}
+
+.welcome-container p {
+  margin-top: 15px;
+  font-size: 20px;
+}
+
+.welcome-container button {
+  margin-top: 30px;
+  padding: 12px 30px;
+  font-size: 16px;
+  border: none;
+  border-radius: 25px;
+  background: white;
+  color: #1e3a8a;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.welcome-container button:hover {
+  background: #e0e7ff;
+}
